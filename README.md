@@ -4,6 +4,8 @@ SplatReady is a PlayCanvas Gaussian Splat web-delivery gate. It helps a 3D or fr
 
 > Can this `.sog` or `.ply` splat be safely embedded into a real website?
 
+Live demo: https://bruno-yu.github.io/splatready/
+
 The tool sits after capture/editing workflows such as SuperSplat. It does not generate splats, edit splats, convert PLY to SOG, or host assets. It validates the browser delivery risk and generates an implementation-ready delivery package.
 
 ![SplatReady desktop screenshot](docs/splatready-desktop.png)
