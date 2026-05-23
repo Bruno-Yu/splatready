@@ -1,0 +1,52 @@
+:root {
+  --surface: oklch(94.4% 0.012 104);
+  --panel: oklch(89.2% 0.018 103);
+  --void: oklch(17.5% 0.014 172);
+  --text: oklch(37% 0.018 115);
+  --viewer-text: oklch(88% 0.012 115);
+  --muted: oklch(50% 0.016 110);
+  --strong: oklch(20% 0.018 118);
+  --line: oklch(78% 0.018 108);
+  --line-strong: oklch(64% 0.025 108);
+  --accent: oklch(57% 0.118 162);
+  --pass: oklch(52% 0.123 151);
+  --warn: oklch(66% 0.134 78);
+  --danger: oklch(55% 0.161 28);
+  --sans:
+    'Aptos', 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+  --mono: 'SFMono-Regular', 'Roboto Mono', 'Cascadia Code', ui-monospace, monospace;
+
+  color: var(--text);
+  background: var(--surface);
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--surface);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border-radius: 0;
+}
